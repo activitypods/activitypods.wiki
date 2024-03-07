@@ -3,6 +3,7 @@
 We have regular meetings where we talk about our work on and with ActivityPods. Feel free to join, if you are curious or have an issue that you would like to talk about!
 
 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
+:clock1: When ? Every Thursday at 3pm CET
 
 # ​Notes for 2024-03-07
 
@@ -17,31 +18,34 @@ Goal is to dereference the public key in the WebId, because Laurin is working on
 
 ## Self-hosting
 
-People are worried about having to choose a Pod provider, and would prefer to have their own self-hosted Pod Provider.
+People are worried about having to choose a Pod provider, and would prefer to have their own self-hosted Pod Provider (with only their account).
 
 - This is something we plan to offer
-- We need to create an issue about this subject.
+- Mastodon offer an installation for one-account instances
+- Damon will create an issue about this subject.
 
 ## Mastopod presentation by Sébastien
 
-- Took around 3 working days to code
-- Uses client-to-server API and supports foreign account infinite scrolling (in comparison to Mastodon)
+https://github.com/assemblee-virtuelle/mastopod
+
+- Took around 3 working days to code until now
+- Uses client-to-server API and supports foreign account infinite scrolling (in comparison to Mastodon). We think we are the only one to do that ! Required to pass through our proxy to solve CORS problems, and also because some Mastodon servers are running in "protected" mode, which require HTTP signature to fetch objects.
 - We fixed Mastodon-compatibility problems https://github.com/assemblee-virtuelle/semapps/pull/1238
-- We improved useCollection to handle infinite loader. Loading inbox, outbox or followers/following lists is now very easy, thanks to react-query.
+- We improved `useCollection` hook to handle infinite loader. Loading inbox, outbox or followers/following lists is now very easy, thanks to react-query. https://github.com/assemblee-virtuelle/semapps/pull/1237
 
 ## Presentation of Memory by Damon
 
 - Focus on UX
 - Selection of communities
 - Use Signal protocol for encryption
-- Side Note: There's a new article from Inrupt team about Solid & E2EE: https://www.inrupt.com/blog/solid-e2e
+  - Side Note: There's a new article from Inrupt team about Solid & E2EE: https://www.inrupt.com/blog/solid-e2e
 - More questions maybe next week!
 
 ## NLnet
 Call between Sébastien and employee at NLnet.
 - Funding Requirements: Mostly, they can't fund pure maintenance work, in contrast to what the name suggests.
-- They talked about the worries of where Solid is going and that it hasn't gained wide-spread adoption. Doubts were expressed, if ActivityPub is going to make the race and attract majorities (over ATProto for example). But since APods is very modular, it should be possible to change protocols if the time requires to or to use bridges
+- They talked about the worries of where Solid is going and that it hasn't gained wide-spread adoption. Doubts were also expressed, if ActivityPub is going to make the race and attract majorities (over ATProto for example). But since APods is very modular, it should be possible to change protocols if the time requires to or to use bridges
 
 ## My Data tab
 
-- Sébastien is going to implement a new tab on the ActivityPods app that can let users browse the data in their pods.
+- Sébastien is going to implement a new tab on the ActivityPods frontend app that can let users browse the data in their pods.
