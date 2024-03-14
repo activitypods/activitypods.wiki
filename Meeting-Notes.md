@@ -5,6 +5,43 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-03-14
+
+- Migration from Community Solid Server to Semapps / APods (Maxime) & Solid Compliance    
+    - Maxime is working on Startin-Blox for indexing using communica (https://comunica.dev/)
+    - Maybe Maxime could work on that since Sébastien is too busy
+    - Theo and Sébastien talked about developing an extension for Community Solid Server: It should be fairly straight-forward since it is built modularly using js classes
+
+- NLNet funding
+    - Deadline 2024-04-01 (the one after that is in June, NLNet recommended to apply before)
+    - Release for 2.0. is taking longer
+    - Funding request for making APods triple-store agnostic
+    - This could support quad-store and bring us closer to Solid-LDP-Compliance
+    - And we could use Oxigraph
+    - Sébastien is not sure if he can write an application by April.
+        - Guillaume offered support and will talk to Maxime
+
+- Updates on MyData Tab in APods client    
+    - https://github.com/assemblee-virtuelle/activitypods/pull/190
+    - In the future, deleting / editing should be possible
+    - Since many properties are rather boring for end-users we might have a developer-view option
+    - Sebastient will present at fedi forum
+    
+- Sébastien is going to write a blog article about his learnings from implementing an Apods Mastodon client
+- Review Comment from Sébastien on Damons latest comment on custom subdomain webids
+    - https://github.com/assemblee-virtuelle/activitypods/issues/192 For now, the feature request is mostly intended to support webid / actor addressing with custom subdomains, e.g. https://alice.mypod.store
+
+- Memory    
+    - The team is partly based in Nigeria, partly USA
+    - 2 developpers
+    - Mostly going to be open-sourced (excluding UI)
+    - Work so far has mostly been on research, design (UX, UI largely settled), engaging with communities, and planning
+    - NLNet might be a place to apply for funding for the backend (they prefer research and development work)
+    
+- Future discussion: Becoming more protocol-agnostic (looking at popularity of bluesky/ATProto etc.), c.f. BridgyFed (user-level translator) Cf Granary : https://github.com/assemblee-virtuelle/activitypods/issues/184 (maybe something for requesting grants from)
+    - Adopting different communication protocols should be fairly easy.
+    - Adopting alternatives to Solid is hard, since APods is all about RDF
+
 # ​Notes for 2024-03-07
 
 ## LDP Registry
