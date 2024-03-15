@@ -22,10 +22,10 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
         - Guillaume offered support and will talk to Maxime
 
 - Updates on MyData Tab in APods client    
-    - https://github.com/assemblee-virtuelle/activitypods/pull/190
-    - In the future, deleting / editing should be possible
-    - Since many properties are rather boring for end-users we might have a developer-view option
-    - Sebastient will present at fedi forum
+    - Video here: https://github.com/assemblee-virtuelle/activitypods/pull/190
+    - In the future, deleting / viewing permissions should be possible
+    - Since many properties are rather boring for end-users we might have a developer-view option (which could also allow to view JSON-LD and Turtle data)
+    - Sebastien will present at fedi forum
     
 - Sébastien is going to write a blog article about his learnings from implementing an Apods Mastodon client
 - Review Comment from Sébastien on Damons latest comment on custom subdomain webids
@@ -40,7 +40,7 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
     
 - Future discussion: Becoming more protocol-agnostic (looking at popularity of bluesky/ATProto etc.), c.f. BridgyFed (user-level translator) Cf Granary : https://github.com/assemblee-virtuelle/activitypods/issues/184 (maybe something for requesting grants from)
     - Adopting different communication protocols should be fairly easy.
-    - Adopting alternatives to Solid is hard, since APods is all about RDF
+    - Adopting alternatives to Solid is hard, since Solid define everything about how we should store data, handle permissions, etc.
 
 # ​Notes for 2024-03-07
 
