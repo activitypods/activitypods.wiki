@@ -1,9 +1,21 @@
-# Notes of Weekly Meetings (Thursday 15:00 CET)
+# Notes of Weekly Meetings (every Thursday, 15:00 CET)
 
 We have regular meetings where we talk about our work on and with ActivityPods. Feel free to join, if you are curious or have an issue that you would like to talk about!
 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
+
+# Notes for 2024-03-21
+
+Hadrian Zbarcea attended who is currently community manager at Inrupt, among others.
+- He's very interested in the project and was sharing ideas about import and export across different pods and about a no-login / ssh-style login structure for a basic local-first pod server, e.g. for testing-purposes.
+- He also offered to add AcitivtyPods to https://solidproject.org/apps and https://solidproject.org/users/get-a-pod
+- And he advocated for participation in the current solid hackathon: https://solidhack.org/ (possibly for pod export and import)
+- Other topics we touched and for future discussion: Portability of WebId, Import and Export of Pods
+
+Sebastién was at FediForum and gave a 5-minute introduction to MastoPod. Afterwards there was a workshop and some basic notes were taken: https://notes.qiqochat.com/p/cc1-GrcfqOqdeUGrFpqgSmSruwvtc-cuWMJ-2-4?showControls=true&showChat=false&showLineNumbers=true&useMonospaceFont=false&userName=Sebastien%20Rosset&embed=true
+
+Damon was interested in possible ATProto PDS (Personal Data Store) integration with APods and opened a [discussion](https://github.com/assemblee-virtuelle/activitypods/discussions/196). Same for Nostr, which is a very straight-forward, simple protocol that works with relays ([discussion](https://github.com/assemblee-virtuelle/activitypods/discussions/199)). Since everyone is quite busy at the moment, this might take a while to progress.
 
 # Notes for 2024-03-14
 
