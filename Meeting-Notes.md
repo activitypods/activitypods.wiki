@@ -5,6 +5,50 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-03-28
+- Chat about the merits of ActivityPods (sorry, not everything documented here)
+    ​- Migrating data between pods / AP accounts
+    - One account for multiple purposes
+    - spec compliance and interoperability
+- Opinions on Solid
+- should public data be stored in the same format / way than private data (sub question : is solid adapted for public data?)
+- How do federate / pin / share data in solid?
+    - with https://app.syreen.fr/, data made public by changing the WAC-(web acces control) permission is shared with an aggregator pod as relay (semapps ldp server)
+    - The aggregator can be used to view the data (aggregators have the possibility to server different purposes)
+    - OOD and COD (Open online datastore; Collective online datastore)
+    - data stored with public or within organisation, respectively
+- What is public vs private vs inaccessible data in AP vs Solid
+    - Using data for private purposes (e.g. login with my solid pod, store new data there)
+    - Using data for social purposes (ActivityPub) (e.g. talk with my friends, my family, etc).
+    - Using / advertising data for platforms like ebay
+    - Publishing data for public purposes, e.g. scientific data, wikidata
+- what is your objective in medium term?
+     - deliver activitypods 2.0 before summer
+     - ask for grant on 1st of June (work done with several developers)
+    - developers (a lot of issues open in semapps, we could use 10 devs)
+    - grants
+    - more applications using APods
+    - Support multiple / other triple store / quad store
+    - More compatibility with solid
+    - stability
+    - security
+    - documentation
+    - credibilty
+    - scalability
+    - APods has a great opportunity to have global impact: access to huge userbase and various applications; social communication, (Social) data storage; data sharing
+- What's the purpose of showing of Mastopod as APods app
+    - Show that it's easy to have one account for multiple purposes
+    - show that it was easy to implement, since you only need a client to implement
+    - quicker and easier to build applications with access to existing data and users
+- Damon on AP relay to test 
+    - following mastodon hashtags, instances and similar (mastodon streaming api -> AP actor (https://github.com/astro/buzzrelay)
+    - next: allow-list federation & authorized fetch
+    - goal: allow more granular content-control (e.g. filtered by criteria other that hashtags) -- bluesky in comparison has support for custom feeds right now (e.g. about ice cream)
+    - goal: add outbox to add support for relaying AP activities
+- new "my data" explore tab on native APods client: https://github.com/assemblee-virtuelle/activitypods/pull/190 with i18n translations for the data
+- new draft by Sébastien "big data to proximity data"
+https://docs.google.com/document/d/1akCvhbx--4-7TczogUcyHu0tfnENaEcl/edit?usp=sharing&ouid=117895457416604421615&rtpof=true&sd=true
+
 # Notes for 2024-03-21
 
 Hadrian Zbarcea attended who is currently community manager at Inrupt, among others.
