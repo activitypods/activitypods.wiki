@@ -5,7 +5,83 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-04-04
+
+
+- FeStoDon
+- Laurin: Testing in SemApps
+    - PodService or not
+- Sebastien's refactoring of collections
+- Julien: 2-3 potential applications for APods (and potential fundings)
+    - privacy & consent
+    - indexing digital commons (world commons catalog)
+    - collective open datasets
+- Sébastien: idea for geolocalized message app
+
+## FeStoDon (Application from French Academia Network planning to use APods)
+
+Contacted by EHSS, building a consortium within the CNRS. As academic actors, they are going to apply for a call for project. They want to make an application for researchers based on ActivityPods. They are major players in the academic field, and they have good chances to be selected.
+
+Open Science / privacy / decentralized communication between pods / share data between services / 
+
+Potential additional resources to hire developpers for APods
+
+Challenges : increasing security / versioning / user interfaces / 
+
+Next steps ? : submit application on may 2d 2024 / goal : write the grant application beforehand / sync w/ the project leader to identify where to contribute on a technical aspect or scientific dimension /  
+
+## Testing in semapps
+
+- Unit test on key servers  - should they use the semapps pod service?
+    - The pod service might migrate to APods in the future, so if we need additional pod-integration tests, add them there.
+    - Unit test vs integration tests
+
+Tech channel on Matrix ? 
+- Laurin will add new channel and rename newbie to implementer's / users channel
+
+## Refactoring of collections
+
+PR containing this current work : https://github.com/assemblee-virtuelle/semapps/pull/1242
+
+Add items to collections (activty stream spec : follower collection / like collections / replies .... ) 
+Collections are added automatically but need for creating collections (i.e. events)
+All what was in the APods backend side is being moved to the application part
+Refactoring on the registry  
+Options of the collection: sorting, etc... Before it was used on the memory
+Main idea: push this feat to integrate it into ActivityPub spec itself
+
+Sebastien happy :)  : it was a feat he wanted to integrate since a long time
+
+https://activitypods.org/specs/solid/#patch-method-
+
+Collection is not a container, it's another way to store data. You can't post to a collection (items are uri linked to the container ?).
+
+## 2-3 potential applications for APods (and potential fundings)
+
+1. Met several actors in Canada, including Digital Transparency Lab: https://www.transparencylab.ca/. There is new regulations in Canada inspired from EU regulations (DSA, GDPR...). A new way to consent on services online (alternative to the "I accept the CGU"...). Decoupling between what the company saves in their database, and what is saved on the user's data space. ActivityPods is a really interesting solution for this kind of usage. cf : https://docs.google.com/presentation/d/1dyRuz8gtl_-retPOSe3UdYBjbmM9kmaG4IQliNUqDdQ/edit?usp=sharing
+
+2. Use ActivityPods to create some kind of "digital commons catalog". Trying to find a way to fund this kind of project.
+
+3. Collective online datasets. A application grant was deposited to NGI (Commons Fund) : https://commons.ngi.eu/. Use ActivityPods to store decentralized data. One challenge would be to allow to create CODs (collective online datastore), another would be to create a frontend that is easy to use. Ideally something close to Git.
+cf : https://docs.google.com/presentation/d/1kkzJ5nx5EtPz9nFNUVBCsoukzuCtLb88gH7irEmN2BE/edit?usp=sharing / https://docs.google.com/spreadsheets/d/1QN0zkzjrJf4nJ3klgzz0FXDw0l-SRD6u6r83_6NsDCA/edit?usp=sharing 
+
+## Application idea : geolocalized message app
+
+Yaourtophone (~ "tin can phone")
+
+Messages only for people close to you geographically (in a radius of 10 km for instance) / distinguish people having received or not the message
+
+Idea's roots : Guillaume lives in a countryside / group of people are spread on the territory / some message subjects are more relevant for people near you.
+
+A POC to show off what could be done w/ APods.
+
+[name=Julien] - Idea to invent a FLOSS and decentralized dating app
+
+question about privacy : would it be possible for an user to choose to share its location or not / with whom ?
+
+
 # Notes for 2024-03-28
+## Agenda
 - Chat about the merits of ActivityPods (sorry, not everything documented here)
     ​- Migrating data between pods / AP accounts
     - One account for multiple purposes
