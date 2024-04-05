@@ -20,7 +20,7 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 
 ## FeStoDon (Application from French Academia Network planning to use APods)
 
-Contacted by EHSS, building a consortium within the CNRS. As academic actors, they are going to apply for a call for project. They want to make an application for researchers based on ActivityPods. They are major players in the academic field, and they have good chances to be selected.
+Contacted by EHESS, building a consortium with the CNRS and other academic players. As academic actors, they are going to apply for a call for project. They want to make an application for researchers based on ActivityPods. They are major players in the academic field, and they have good chances to be selected.
 
 Open Science / privacy / decentralized communication between pods / share data between services / 
 
@@ -29,6 +29,8 @@ Potential additional resources to hire developpers for APods
 Challenges : increasing security / versioning / user interfaces / 
 
 Next steps ? : submit application on may 2d 2024 / goal : write the grant application beforehand / sync w/ the project leader to identify where to contribute on a technical aspect or scientific dimension /  
+
+More infos about the project [here](https://pad.lescommuns.org/FeStoDon-en)
 
 ## Testing in semapps
 
