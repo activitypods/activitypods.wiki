@@ -8,10 +8,10 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 # Notes for 2024-04-11
 
 - Quad stores and Fuseki
-    - we have fuseki 3.5 running; fuseki is on version 5 or so
-    - Right now, new graphs can be created with SPARQL but need to be set in the configuration to be persisted. It's not really been desinged for the use case to have a lot of named graphs, at least not in out version. 
-    - Semapps uses a named graph for acl, one default graph
-    - we can add an application for refactoring to the grant (will require research on details). We will probably want named graphs, to support triples with multiple resources (named gaph is equivalent to the resource name).
+    - we have fuseki 3.19 (?) running; fuseki is on version 5 or so
+    - Right now, new graphs can be created with SPARQL but need to be set in the configuration to be persisted. It's not really been designed for the use case to have a lot of named graphs, at least not in our version. 
+    - Semapps uses one default graph, one named graph for acl, one for mirrored (cache) resources.
+    - we can add an application for refactoring to the grant (will require research on details). We will probably want named graphs, to support RDF resources, that is triples with multiple resources (named gaph is equivalent to the resource name).
     - oxigraph has the downside of not supporting multiple datasets per instance (would require multiple app instance) > to investigate
         - https://github.com/oxigraph/oxigraph/issues/658
     - discussion on rdf star (statements about triples) vs named graphs / quads
@@ -20,31 +20,33 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
       - check documentation for migration
   - GDPR compliance: delete and export pod data (Laurin)
   - documentation
+  - final tests
   - Will be finished on 1st of July maximum
 - News from Hadrian
     - We had a meeting on Monday. He supports the project with advocacy and suggestions for progressing the project, e.g. funding models, community work, ...
     - We're creating action items right now.
-- Another meeting with FeStoDon, the french academia consortium, to discuss requirements
-    - 2 devs, one back- one frontend
+- Another meeting about project FeStoDon with the french academia consortium, to discuss tech requirements
+    - ideally we would need 2 devs, one back- one frontend
     - they need versioning / journaling for resources
-    - they are asking for 1 million, could fund develeopment for ~3 years
+    - they are asking for 1 million, could fund development for 2-3 years
     - first, this will be used as a test for a dozen of labs, to see how well it works
-    - Their objective to have close cooperation
-- Sebastien had meeting with another project last week that is considering to develop their next application with APods
+    - Their objective is to increase cooperation between research labs
+- Sebastien had meeting with https://letsco.co last week that is considering to develop their next application with ActivityPods
 - Developer Experience and RDF Typing
     - Laurin considers using LDO (Linked data objects) or ldkit in the future. It has typing support. You don't need to worry about JSON-LD formatting (with prefix, with URL, without anything...)
     - We need to evaluate how much time it would take to setup and maintain
 - Things to apply for in the new grant request
-    - talk about it another time
+    - We'll talk about it another time
 - Updates from Memory
     - Setting up a fork of Mastopod with IPFS data store
     - they got an ios dev
     - more to come next week :)
 - PadPod / PodPad Application Idea
-  - idea to have application for pads in APods
-  - will require real time crdt server
+  - https://github.com/assemblee-virtuelle/activitypods/discussions/209
+  - idea to have application for pads in ActivityPods
+  - will require real time crdt handled by app backend
   - maybe worth checking out https://dokie.li/ and https://cryptpad.fr/
-
+  - feel free to post other app ideas on the same category
 
 # Notes for 2024-04-04
 
