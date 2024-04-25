@@ -5,6 +5,20 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+
+# Notes for 2024-04-25
+
+Laurin has been finishing the key and migration service. Some unit test cases for migration to go still
+
+Memory (Damon)
+- moving albeit not as fast as hoped
+- looking at implementing proxies to fetch data for clients (same as with apods)
+- studying relays for custom feeds
+
+Sebastien met with Hadrian about pathways for APods on Monday, now every fortnight
+
+There was an issue with mypod.store which prevented server from starting due to database inconsistencies. Fixed for now. Laurin creates an issue to fix inconsistencies and prevent them from stopping startup.
+
 # Notes for 2024-04-11
 
 - Quad stores and Fuseki
