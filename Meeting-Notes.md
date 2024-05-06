@@ -6,6 +6,39 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - :clock1: When ? Every Thursday at 15:00 CET
 
 
+# Notes for 2024-05-06 Meeting with Hadrian
+​Sebastien was at the Solid Symposium
+- Talked with a lot of people on AP and solid topics
+- Talked with Sarven about AP and Solid
+    - goal is to add more glue between solid and AP, Hadrian notes that AP  should not become a part of the solid spec but that solid notifications do not cover a lot of common use cases
+
+- Another company is planning to use Pods with AP, so there might be a second implementation on its way in a while
+
+Hadrian had brought up the idea of the management API at the Community Group meeting
+- Positive feedback
+- issue: resource constraints - who can work on it?
+- it's going to be put on the agenda again, Sébastien is going to join next meeting
+
+Pod Export
+- Exporting Pods (Laurin will work on this) - frontend app traverses ldp containers vs backend
+    - server-side (preference): backend can handle compression and supports asynchronous processing; backend can sign the export; faster
+    - client-side: you can't guarantee, if the content of the pod is authoritative and complete; how do you deal with large files?
+    - also, we need to differentiate between archive structure and the way you build it (git repository style)
+    - There have been discussions on this, Hadrian will send the links and put it on the agenda for the community group for Wednesday
+
+Other technical discussions
+- structure of webId URIs: URIs tie you to a DNS domains.
+- we should separate between identity, address, identifier
+- ideally, the URI slug should be globally unique (to not be dependent on provider); those problems have been solved before - rather than the current webId spec, it might be better to instead state requirements to be fulfilled (e.g. like with DID, public key encoded in webId, so that two webIds with the same key but different domains are treated as the same entity)
+- Concept of pods with cdn - how do you manage permissions for intermediaries
+- Seb: Ideally, pods should talk to each other directly
+- issue with routing and identifier; Hadrian really happy about: https://keri.one/
+
+**Action items**
+- put together use cases for solid -- what does this imply in regard to a pod management API
+    - e.g. read, right, migrate, trusted apps, ...
+
+
 # Notes for 2024-04-25
 
 Laurin has been finishing the key and migration service. Some unit test cases for migration to go still
