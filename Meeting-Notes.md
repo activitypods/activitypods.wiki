@@ -11,13 +11,13 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - Sebastien at solid symposium in Belgium
     - spoke with people from muze.nl - they plan to create a pod provider in php with AP support
     - one of the workshop take aways: solid will need a stronger ecosystem of apps, not only the one killer app
-    - sebastien raised chritique of hierarchical pod structure, he also posted an issue (see also https://github.com/assemblee-virtuelle/activitypods/issues/220) 
-    - talk on data space - they seem to put little effort in data privacy and the intentions are rather to put data together and create value from that. The goal is to agree on APIs within the industries. Also they want support for law-enforcement acess.
+    - sebastien raised critique of hierarchical pod structure, he also posted an issue (see also https://github.com/assemblee-virtuelle/activitypods/issues/220) 
+    - talk on data space - they seem to put little effort in data privacy and the intentions are rather to put data together and create value from that. The goal is to agree on APIs within the industries. Also they want support for law-enforcement access.
     - Chat about dev experience: https://hackmd.io/cR9W1RiyQX61eYN6JLAwLw
-    - https://m-ld.org/
-    - \<chats about how people from solid world have trouble understanding AP>
+    - Workshop from the creator of https://m-ld.org/
+    - Generally, people from solid world have trouble understanding AP
 
-- nl net grants
+- nlnet grants
     - most projects from the current grant are finished
     - the application is due on first of June
     - For the next grant, we will apply for issues around
@@ -26,9 +26,9 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
         - NextGraph compatibility
         - LDO support (frontend and backend)
         - making semapps frontend packages compatible with any solid pod
-        - solid compliance
-        - Linked Data Fragments
+        - Linked Data Fragments (?)
         - Collective Online Datastores
+        - Importing data from another pod or Mastodon account
 
 
 # Notes for 2024-05-06 Meeting with Hadrian
