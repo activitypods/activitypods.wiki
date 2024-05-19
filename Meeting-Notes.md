@@ -6,6 +6,13 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - :clock1: When ? Every Thursday at 15:00 CET
 
 
+# Notes for 2024-05-16
+
+- Talked about fixes for failing unit tests in the key service with version 2.0 branch
+- Discussed what is left to do for the nlnet application for June.
+- We are going to start with **~15min technical meetings on Mondays, Wednesdays, and Fridays (on demand)** to update each other regularly on what we have been or are going to code so that it's easier to coordinate, get opinions, and not interfere with each other.
+
+
 # Notes for 2024-05-09
 
 - Sebastien at solid symposium in Belgium
