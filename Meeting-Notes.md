@@ -6,6 +6,27 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - :clock1: When ? Every Thursday at 15:00 CET
 
 
+# Notes for 2024-05-23
+
+
+- Updates from [GENeurope](https://gen-europe.org/)
+    - ideal: every eco-community has its own COD, every person has a POD
+    - share a common mindset on how data is to be shared rather than gathered 
+    - applied for funding which we can benefit from by helping them with development
+    - maybe they can get funding for developing CODs and then as a second step on top of this apps like classified ads
+
+- Update from CG
+   - Could become a Special Topic maybe together with slash-semantics
+   - Collides with the hierarchical problems. Looks like an open issue for them.
+   - Sympathy for storing nquads
+   - Some people discovered the possibility of triplestore storage !
+   - Would be less GDPR compliant to do it on the client side.
+
+- NLNET submission
+    - There's a call on monday about NextGraph integration and defining milestones in that regards
+    - Submission almost finished. Some github issues to be created
+    - ActivityPub groups, Bluesky compatibility, DID, etc, could be put in another grant request. Groups more relevant when we will have CODs.
+
 # Notes for 2024-05-16
 
 - Talked about fixes for failing unit tests in the key service with version 2.0 branch
