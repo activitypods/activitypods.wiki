@@ -6,6 +6,26 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - :clock1: When ? Every Thursday at 15:00 CET
 
 
+# Notes for 2024-05-30
+
+ActivityPods and Nextgraph updates:
+- On Monday, there was a meeting with Niko, about milestones on NextGraph integration (relevant for nlnet application)
+- A lot of new issues were created, mostly on semapps, e.g. https://github.com/assemblee-virtuelle/semapps/issues/1263
+- One issue is that in nextgraph all graphs use cryptographic identifiers (`did:ng`) which will need to be mapped to http URIs. So all URIs will have a cryptographic URI now.
+
+Cooperative for ActivityPods
+- Future idea
+- One motive is to foster maintenance, refactorings, community and application ecosystem.
+- nlnet is great but does can't finance maintenance work
+- We will need a lot more stability before growing. This is something we can and should do after we finished with version 3
+
+NLNET
+- Application almost finished, will be sent tomorrow
+
+Others
+- there is a person running a company hosting single-user mastodon instances. He's willing to give away 10,000 USD for a deviant art alternative based on AP. APods could be a good software to use here.
+    - There are probably a lot more of those initiatives coming up in the next time
+
 # Notes for 2024-05-23
 
 
