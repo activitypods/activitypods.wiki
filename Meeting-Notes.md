@@ -5,6 +5,14 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-05-06
+- Present: Damon, Laurin
+- Nlnet Submission finished
+- Sébastien on leave
+- discussion on moderation in APods
+    - Currently we have basically no moderation tooling
+    - Damon raised the issue that moderation of instance administrators (for non-illegal content) has the threat of patronizing users. More fine-grained methods using e.g. external lists as done with ATProto is a more sensible approach. Laurin agrees.
+- Laurin low on money right now and is looking for job opportunities until the next nlnet grant comes
 
 # Notes for 2024-05-30
 
