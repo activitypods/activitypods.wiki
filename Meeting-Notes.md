@@ -5,6 +5,27 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-05-13
+
+Present: Damon, Sébastien, Laurin
+​
+## Updates on issues Sébastien was tackling
+- Invitations for events from WelcomeToMyPlace to someone who hasn't installed it -- users should be able to disable messages from there.
+With APods2, installing the app will create new container(s).
+If you get an invite, your pod will store it for you. However the container hasn't been created. 2 Options:
+    - Either create a collection even without having installed the app (dirty solution, easier for now)
+    - Or iterate through the inbox for old events once installing the app
+- Seb changed the ldp registery so that every pod has its own registry. This makes sense since apps like wtmp are external but it makes it hard again for pods without the app. Using controlled containers everywhere makes startup slow having to register every route into cache. Alternative: type index (preferred)
+- announcer service (later to be changed to capabilities): problems with concurrency and authorization and information that might become available after some time - sending an email notification the event to others might cause problems because not all data and permissions are available yet
+- In solid we are not able to mirror remote resources. With APods is possible though using mirrored graphs. This makes querying and filtering data easy. E.g. for finding contacts and searching infos about them. Sébastien will ask the solid community how they handle this caching issue (if they do).
+
+## Solid Notification Protocol & WebSockts (Laurin)
+- Laurin has implemented a new moleculer-web service mixin to support registering websocket routes.
+- He now creates a service to support the Solid Notification protocol over a WebSocket channel (currently only hooks are implemented). Note: He could check, if we can implement support for pings / polling to check, if web hook connections are still alive.
+
+## Others
+Laurin received work opportunies, one for frontend work, one for creating an APods based blogging app.
+
 # Notes for 2024-05-06
 - Present: Damon, Laurin
 - Nlnet Submission finished
