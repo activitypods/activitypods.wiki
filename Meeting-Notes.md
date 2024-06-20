@@ -5,6 +5,17 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-05-20
+Present: Damon, Sébastien, Laurin
+
+- How would content annotation / labelers work?
+    - Labelers should be completely separate services that you can subscribe to / fetch for content of interest. The original activities shouldn't be modified
+    - Clients or Apps can manage the annotation information correctly in regard to UX/UI
+- Dan (Pixelfed) would like to consider APods as a messenger app, called SUP.
+    - APods for transport & storage; encryption would have to be done client-side
+- What is left for 2.0?
+     - migration of WelcomeToMyPlace, documentation, tutorials, app boilerplate, logic and frontend for apps with changing access needs
+
 # Notes for 2024-05-13
 
 Present: Damon, Sébastien, Laurin
