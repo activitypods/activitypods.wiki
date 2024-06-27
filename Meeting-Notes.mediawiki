@@ -5,6 +5,27 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-05-27
+Present: Damon, Sébastien, Laurin, Carty
+
+​- Brief update of Solid notifications
+    - Push and pull notifications to watch for resources and containers changes
+    - Also a way to watch for collections
+    - Laurin implemented Websockets and Sébastien already implemented Webhooks
+    - Works with Mastodon, but also comes automatically for applications that use the `useCollections` hooks.
+    - Laurin is going to help Niko on NextGraph in the next few weeks.
+    - Added cache for Mastopod and ActivityPods frontend. The "stale time" was missing.
+- docker containers and developer experience
+    - Sébastien created docker and docker-compose files for making it easy to set up pod providers.
+        - docker files for all application parts (frontend, backend, welcome to my place, ...)
+    - There was an issue with environment variables for the frontend: Since the frontend is compiled to a bundle with the .env variables in the binary, he had to create an API that translates the .env file to dynamically loadable json
+    - testing / developing: app developers will be able to use docker images of APods instead of cloning the repo and setting everything up manually
+- DIDs in APods with NextGraph?
+    - With NextGraph, every named graph (resource) has it's did indentifier, containing a public key. The same will be true for WebId resources but there are some discussions open on how this will end up.
+- Federated timelines - is that feasible with APods
+    - Not in the same. What makes more sense is to have content aggregators apps which collect activities from users. The user will have to authorize a dedicated app to share certain activities. The app backend would listen to those events and could generate a shared feed from multiple users this way.
+
+
 # Notes for 2024-05-20
 Present: Damon, Sébastien, Laurin
 
