@@ -5,7 +5,9 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+
 # Notes for 2024-05-27
+
 Present: Damon, Sébastien, Laurin, Carty
 
 ​- Brief update of Solid notifications
