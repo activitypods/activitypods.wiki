@@ -5,6 +5,21 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-10-24
+
+Present: Laurin, Alice, Sébastien, Marc
+
+​New meeting for App devs
+- A one in French and soon another one in English.
+- Laurin will find a date
+
+LDO and typings
+- Goal to use for type safety in back- and frontend
+
+Collective Online Datastores
+- Sébastien has been drafting questions on this
+- Sébastient going to look at Community Solid Server, to see how they handle separation of identity and data store
+- Will share a document about how solidweb.me is doing it
 
 # Notes for 2024-05-27
 
