@@ -5,6 +5,24 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-10-31
+*Present:* Bumblefudge, Sébastien, Damon, Laurin, Guillaume
+
+## Capabilities
+Niko and Laurin talked about APods implementation of a capability-mechanism to delegate activity-related authority. We did research on OCapN and considered UCAN and ZCaps and concluded that zCaps seems to be the best fit since it is a thin layer, uses RDF and is closely related to the VC, object Integrity, etc. specs.
+Related FEPs
+- https://codeberg.org/fediverse/fep/src/branch/main/fep/8b32/fep-8b32.md
+- https://codeberg.org/fediverse/fep/src/branch/main/fep/521a/fep-521a.md
+
+We will probably write a blog post about this at some point.
+
+## Native framework for APods?
+- For v3, we will separate the frontend components, so they are usable independently from Apods (in other solid environments). So other solid libraries will be compatible. Same goes for AP Client-to-Server libraries.
+- It might be hard to maintain another framework implementation.
+
+## Timeline for MastoPod
+There will probably be another developer joining us, to help with improvements for MastoPod. We will likely get funding for this.
+
 # Notes for 2024-10-24
 
 Present: Laurin, Alice, Sébastien, Marc
