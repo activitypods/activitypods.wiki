@@ -5,6 +5,32 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Every Thursday at 15:00 CET
 
+# Notes for 2024-11-07
+​
+- News
+    - Sébastien will give a presentation at Solid practitioner meeting on December 5
+    - We are applying for a FOSDEM talk
+
+- CODs update
+    - multiple challenges:
+    - solid interop
+    - create features we need
+    - don't rewrite the APods framework
+    - we are going to do refactorings for the APods grant and we need to be cautious with collisions
+    - Should we allow users to create multi storages / Pods (not affecting multiple cods)?
+    - Séb: Besides refactoring issues, this might be hard in regard to UX
+    - Though it might be useful to split WebId storage and rest data storage
+    - implement solid OIDC
+    - manage list of owners for resources
+    - how do we manage app, organization, user WebIds
+    - sub-groups: Do they have separate WebIds? What about ACLs here?
+    - SAI apps and organizations - who authorizes / "installs"?
+        - SAI also allow delegated grants, that would be useful at some point.
+
+- reactive frontend (moved to later)
+- beginners meeting: there is a person interested from GEN Europe, there were no responses to Laurin's poll
+- cdlt querying for blogging app object suggestions: probably we can create a `Server` in react admin otherwise a custom SPARQL query
+
 # Notes for 2024-10-31
 *Present:* Bumblefudge, Sébastien, Damon, Laurin, Guillaume
 
