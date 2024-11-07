@@ -6,7 +6,8 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - :clock1: When ? Every Thursday at 15:00 CET
 
 # Notes for 2024-11-07
-​
+​*Present: Sébastien, Laurin, Marc, Damon*
+
 - News
     - Sébastien will give a presentation at Solid practitioner meeting on December 5
     - We are applying for a FOSDEM talk
