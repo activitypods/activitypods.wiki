@@ -3,7 +3,29 @@
 We have regular meetings where we talk about our work on and with ActivityPods. Feel free to join, if you are curious or have an issue that you would like to talk about!
 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
-- :clock1: When ? Every Thursday at 15:00 CET
+- :clock1: When ? Bi-weekly on Thursdays at 15:00 CET (see the matrix chat for announcements; the other week will be technical meetings)
+
+# Notes for 2024-11-28
+
+- There's a technical discussion about missing requirements of the Client to Server spec on the Social Hub forum
+    - we sould chime in on that!
+        - Sébastien has drafted an article on this topic already
+    - MastoPod is c2s only
+    - we need inbox collection filtering and applied for funding for that
+        - Steve has considered applying for funding for that before
+        - We have applied for funding on MastoPod in regard to that
+- Updates on Collective Online Datastores
+    - We talked with elf Pavlik about the Solid Application Interoperability spec, authorization, creating groups/organizations and sharing / granting data access
+    - APub is the easy part here, solid the hard one (not much specified in that regard)
+- Mastopod (Sébastien shows a demo)
+    - Multi-language
+    - You can upload images to post, thanks to Sylvain
+    - Public and private profiles, and posts
+    - bookmarking <- and how is this standardized
+- Blogging App updates
+    - People are starting to use it and give feedbacks
+    - Screenshots https://fosstodon.org/@laurin@mastodon.online/113403424238810069
+
 
 # Notes for 2024-11-07
 ​*Present: Sébastien, Laurin, Marc, Damon*
