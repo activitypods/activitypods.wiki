@@ -5,6 +5,70 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Bi-weekly on Thursdays at 15:00 CET (see the matrix chat for announcements; the other week will be technical meetings)
 
+# Notes for 2024-12-19
+
+Presents: Sébastien, Laurin, Niko, Sylvain, Damon
+
+### WAC permissions
+
+We realized that our WAC implementation are not compliant with the specs. We always look for the "default permissions" of the parent containers, but in Solid if we find an authorization attached to a resource (a document, even a blank one), we must NOT look at the parent containers.
+
+There will be a Special Topic meeting in January to talk about this.
+
+It may be difficult to make the WAC permissions evolve because now everything will be done on the new LWS working group ?
+
+We need to check if we can do that with ACP. But ACP has no editor at the moment...
+
+Maybe ask Pavlik how he uses ACP for default containers permissions ? (this is needed for SAI)
+
+In the meantime, we are not going to change our way to handle default container permissions, because it would render our code much more difficult to maintain.
+
+### Troubles with proxy
+
+https://github.com/assemblee-virtuelle/semapps/issues/1343
+
+Good work from Sylvain, it has been merged !
+
+### Update on capabilities
+
+We decided to go with VC, because ZCap is basically abandonned.
+
+Laurin is looking through several libraries. They have advantages and disadvantages. One is by [digital bazaar](https://github.com/digitalbazaar), the other one doesn't support multikey format.
+
+Laurin talked with Niko about the format of VC. VC specs is not very specific about how to do it, the main purpose is more about authentication, while what we do is more related to authorization.
+
+What is left to do is creating the capability, sending it through an activity (Create or Authorize ? to be discussed in issues maybe) and allow the user to invoke the capability.
+
+There is a header in VC spec for this invocation.
+
+Jesse is going to present at the FOSDEM something about having SPARQL queries with signed results (with VC) (with partial disclosure...)
+
+### Update on group storages
+
+Almost finished with groups creation, deletion and settings: https://github.com/activitypods/activitypods/issues/357
+
+Then I'll move on with completing SAI implementation, and first of all Data Registries.
+
+Soon we should also have the possibility of having frontend-only apps, because the app installation will not depend on ActivityPub anymore, but will simply use the SAI specs. Noel de Martin has been reporting on this problem.
+
+### Security review processing
+
+Most critical things are about SPARQL injections.
+
+Maybe we can ask some more money to NLNet if it's a lot of work
+
+Maybe use functions like "sparql`here some ${var}`" ?
+
+Maybe use more SPARQL.js ?
+
+Niko already did this kind of checks on the WAC services he implemented in 2021.
+
+### Update on NextGraph
+
+Niko is planning to implement WAC permissions check in NextGraph by early next year. It will only be for Read queries, not Update queries, so we will still need to do more checks on the middleware.
+
+It would be nice to talk about NextGraph during the FOSDEM ActivityPods presentation. The DID part can be interesting for them.
+
 # Notes for 2024-11-28
 
 - There's a technical discussion about missing requirements of the Client to Server spec on the Social Hub forum
