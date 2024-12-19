@@ -7,7 +7,7 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 
 # 2024-12-19 CoreDev meeting
 
-Presents: Sébastien, Laurin, Niko, Sylvain, Damon
+*Present: Sébastien, Laurin, Niko, Sylvain, Damon*
 
 ### WAC permissions
 
