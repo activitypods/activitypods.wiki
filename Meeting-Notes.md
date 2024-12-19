@@ -5,7 +5,7 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
 - :clock1: When ? Bi-weekly on Thursdays at 15:00 CET (see the matrix chat for announcements; the other week will be technical meetings)
 
-# Notes for 2024-12-19
+# 2024-12-19 CoreDev meeting
 
 Presents: Sébastien, Laurin, Niko, Sylvain, Damon
 
@@ -69,7 +69,7 @@ Niko is planning to implement WAC permissions check in NextGraph by early next y
 
 It would be nice to talk about NextGraph during the FOSDEM ActivityPods presentation. The DID part can be interesting for them.
 
-# Notes for 2024-11-28
+# 2024-11-28 open meeting
 
 - There's a technical discussion about missing requirements of the Client to Server spec on the Social Hub forum
     - we sould chime in on that!
@@ -91,7 +91,7 @@ It would be nice to talk about NextGraph during the FOSDEM ActivityPods presenta
     - Screenshots https://fosstodon.org/@laurin@mastodon.online/113403424238810069
 
 
-# Notes for 2024-11-07
+# 2024-11-07 open meeting
 ​*Present: Sébastien, Laurin, Marc, Damon*
 
 - News
@@ -136,7 +136,7 @@ We will probably write a blog post about this at some point.
 ## Timeline for MastoPod
 There will probably be another developer joining us, to help with improvements for MastoPod. We will likely get funding for this.
 
-# Notes for 2024-10-24
+# 2024-10-24 open meeting
 
 Present: Laurin, Alice, Sébastien, Marc
 
@@ -174,7 +174,7 @@ Present: Damon, Sébastien, Laurin, Carty
     - Not in the same. What makes more sense is to have content aggregators apps which collect activities from users. The user will have to authorize a dedicated app to share certain activities. The app backend would listen to those events and could generate a shared feed from multiple users this way.
 
 
-# Notes for 2024-05-20
+# 2024-05-20 open meeting
 Present: Damon, Sébastien, Laurin
 
 - How would content annotation / labelers work?
@@ -185,7 +185,7 @@ Present: Damon, Sébastien, Laurin
 - What is left for 2.0?
      - migration of WelcomeToMyPlace, documentation, tutorials, app boilerplate, logic and frontend for apps with changing access needs
 
-# Notes for 2024-05-13
+# 2024-05-13 open meeting
 
 Present: Damon, Sébastien, Laurin
 ​
@@ -206,7 +206,8 @@ If you get an invite, your pod will store it for you. However the container hasn
 ## Others
 Laurin received work opportunies, one for frontend work, one for creating an APods based blogging app.
 
-# Notes for 2024-05-06
+# 2024-05-06 open meeting
+
 - Present: Damon, Laurin
 - Nlnet Submission finished
 - Sébastien on leave
@@ -215,7 +216,7 @@ Laurin received work opportunies, one for frontend work, one for creating an APo
     - Damon raised the issue that moderation of instance administrators (for non-illegal content) has the threat of patronizing users. More fine-grained methods using e.g. external lists as done with ATProto is a more sensible approach. Laurin agrees.
 - Laurin low on money right now and is looking for job opportunities until the next nlnet grant comes
 
-# Notes for 2024-05-30
+# 2024-05-30 open meeting
 
 ActivityPods and Nextgraph updates:
 - On Monday, there was a meeting with Niko, about milestones on NextGraph integration (relevant for nlnet application)
@@ -235,8 +236,7 @@ Others
 - there is a person running a company hosting single-user mastodon instances. He's willing to give away 10,000 USD for a deviant art alternative based on AP. APods could be a good software to use here.
     - There are probably a lot more of those initiatives coming up in the next time
 
-# Notes for 2024-05-23
-
+# 2024-05-23 open meeting
 
 - Updates from [GENeurope](https://gen-europe.org/)
     - ideal: every eco-community has its own COD, every person has a POD
@@ -256,14 +256,14 @@ Others
     - Submission almost finished. Some github issues to be created
     - ActivityPub groups, Bluesky compatibility, DID, etc, could be put in another grant request. Groups more relevant when we will have CODs.
 
-# Notes for 2024-05-16
+# 2024-05-16 open meeting
 
 - Talked about fixes for failing unit tests in the key service with version 2.0 branch
 - Discussed what is left to do for the nlnet application for June.
 - We are going to start with **~15min technical meetings on Mondays, Wednesdays, and Fridays (on demand)** to update each other regularly on what we have been or are going to code so that it's easier to coordinate, get opinions, and not interfere with each other.
 
 
-# Notes for 2024-05-09
+# 2024-05-09 open meeting
 
 - Sebastien at solid symposium in Belgium
     - spoke with people from muze.nl - they plan to create a pod provider in php with AP support
@@ -288,7 +288,7 @@ Others
         - Importing data from another pod or Mastodon account
 
 
-# Notes for 2024-05-06 Meeting with Hadrian
+# 2024-05-06 meeting with Hadrian
 ​Sebastien was at the Solid Symposium
 - Talked with a lot of people on AP and solid topics
 - Talked with Sarven about AP and Solid
@@ -321,7 +321,7 @@ Other technical discussions
     - e.g. read, right, migrate, trusted apps, ...
 
 
-# Notes for 2024-04-25
+# 2024-04-25 open meeting
 
 Laurin has been finishing the key and migration service. Some unit test cases for migration to go still
 
@@ -334,7 +334,7 @@ Sebastien met with Hadrian about pathways for APods on Monday, now every fortnig
 
 There was an issue with mypod.store which prevented server from starting due to database inconsistencies. Fixed for now. Laurin creates an issue to fix inconsistencies and prevent them from stopping startup.
 
-# Notes for 2024-04-11
+# 2024-04-11 open meeting
 
 - Quad stores and Fuseki
     - we have fuseki 3.19 (?) running; fuseki is on version 5 or so
@@ -377,7 +377,7 @@ There was an issue with mypod.store which prevented server from starting due to 
   - maybe worth checking out https://dokie.li/ and https://cryptpad.fr/
   - feel free to post other app ideas on the same category
 
-# Notes for 2024-04-04
+# 2024-04-04 open meeting
 
 - FeStoDon
 - Laurin: Testing in SemApps
@@ -452,8 +452,8 @@ A POC to show off what could be done w/ APods.
 
 question about privacy : would it be possible for an user to choose to share its location or not / with whom ?
 
+# 2024-03-28 open meeting
 
-# Notes for 2024-03-28
 ## Agenda
 - Chat about the merits of ActivityPods (sorry, not everything documented here)
     ​- Migrating data between pods / AP accounts
@@ -498,7 +498,7 @@ question about privacy : would it be possible for an user to choose to share its
 - new draft by Sébastien "big data to proximity data"
 https://docs.google.com/document/d/1akCvhbx--4-7TczogUcyHu0tfnENaEcl/edit?usp=sharing&ouid=117895457416604421615&rtpof=true&sd=true
 
-# Notes for 2024-03-21
+# 2024-03-21 open meeting
 
 Hadrian Zbarcea attended who is currently community manager at Inrupt, among others.
 - He's very interested in the project and was sharing ideas about import and export across different pods and about a no-login / ssh-style login structure for a basic local-first pod server, e.g. for testing-purposes.
@@ -510,7 +510,7 @@ Sebastién was at FediForum and gave a 5-minute introduction to MastoPod. Afterw
 
 Damon was interested in possible ATProto PDS (Personal Data Store) integration with APods and opened a [discussion](https://github.com/assemblee-virtuelle/activitypods/discussions/196). Same for Nostr, which is a very straight-forward, simple protocol that works with relays ([discussion](https://github.com/assemblee-virtuelle/activitypods/discussions/199)). Since everyone is quite busy at the moment, this might take a while to progress.
 
-# Notes for 2024-03-14
+# 2024-03-14 open meeting
 
 - Migration from Community Solid Server to Semapps / APods (Maxime) & Solid Compliance    
     - Maxime is working on Startin-Blox for indexing using communica (https://comunica.dev/)
@@ -547,7 +547,7 @@ Damon was interested in possible ATProto PDS (Personal Data Store) integration w
     - Adopting different communication protocols should be fairly easy.
     - Adopting alternatives to Solid is hard, since Solid define everything about how we should store data, handle permissions, etc.
 
-# ​Notes for 2024-03-07
+# ​2024-03-07 open meeting
 
 ## LDP Registry
 
