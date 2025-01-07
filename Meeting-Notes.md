@@ -2,7 +2,7 @@
 
 We have regular meetings where we talk about our work on and with ActivityPods. Feel free to join, if you are curious or have an issue that you would like to talk about!
 
-- 📌 Where? https://bbb.paquerette.eu/b/ass-t8y-gvd-pwg
+- 📌 Where? https://bbb.paquerette.eu/rooms/ass-hvm-tbf-usp/join
 - :clock1: When ? Bi-weekly on Thursdays at 15:00 CET (see the matrix chat for announcements; the other week will be technical meetings)
 
 # 2024-12-19 CoreDev meeting
