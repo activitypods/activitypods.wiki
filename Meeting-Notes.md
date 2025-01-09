@@ -5,6 +5,47 @@ We have regular meetings where we talk about our work on and with ActivityPods. 
 - 📌 Where? https://bbb.paquerette.eu/rooms/ass-hvm-tbf-usp/join
 - :clock1: When ? Bi-weekly on Thursdays at 15:00 CET (see the matrix chat for announcements; the other week will be technical meetings)
 
+# 2025-01-09 CoreDev meeting
+
+## Questions about NextGraph integration
+
+How does client-side framework work, is it going to be based on React?
+- The idea is to have a common abstraction that both nextgraph and Apods can use in the "back" (in case of NG it's the local client) and that different reactive frameworks can integrate (In react admin it's called data provider).
+  Eventually, you can write your app with one framework and get compatibility with NG and APods
+- For now, NG is going to be used as a triple store for APods only.
+- Niko is looking for developer support (in rust)
+
+What about braid.js?
+- Criticism: http-only, no e2ee, no rdf and a single crdt method (text-based)
+
+## Data Spaces and RDF Indexing
+Sylvain is going to work on that in the coming months with datami.
+
+## APods and Solid frontend-only apps
+
+Frontend-only apps will soon be possible!
+Will support app of Noel de Martin
+https://github.com/activitypods/activitypods/pull/367
+
+##  ActivityPub integration into Solid
+
+We need to add use cases for the new linked web storage working group > Laurin will write use cases
+
+## Memorandum of Understanding
+
+https://pad.lescommuns.org/GDwoZyzJSkGPnvaOlJrSqA
+
+We need to sign it before the end of February.
+
+Suggestion by Damon: Add a milestone for an Admin Dashboard. It's important to keep admins happy and make moderation easy! We need to ask NLnet if we can add another milestone.
+
+
+## WAC Standard
+
+Should be changed, since not very practical.
+Niko: We are supposed to have a community call soon on that
+
+
 # 2024-12-19 CoreDev meeting
 
 *Present: Sébastien, Laurin, Niko, Sylvain, Damon*
