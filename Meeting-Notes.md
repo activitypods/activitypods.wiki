@@ -3,10 +3,10 @@
 We are having open bi-weekly meetings. In the meetings we demonstrate our current work progress for 20 to 30 minutes and leave room for discussion afterwards.
 
 You are welcome to join if you are interested or want to talk about ActivityPub, Solid or beyond.
-We are looking forward to hear of your ideas, questions, and thoughts!
+We are looking forward to hearing of your ideas, questions, and thoughts!
 
 :timer_clock: When? Every other Thursday at 15:00 CET (in even weeks, as of 2025-04-01 ) \
-:pushpin: Where? https://bbb.paquerette.eu/rooms/ass-hvm-tbf-usp/join \
+:pushpin: Where? https://bbb.paquerette.eu/rooms/ass-hvm-tbf-usp/join
 
 *In the past we had core dev meetings every other week. You can see the minutes for them below as well. We have outsourced them to a different time to keep matters more focused.*
 
