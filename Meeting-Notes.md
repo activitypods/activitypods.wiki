@@ -1,9 +1,14 @@
-# Notes of Weekly Meetings (every Thursday, 15:00 CET)
+# Notes of Weekly Meetings (every other Thursday, 15:00 CET)
 
-We have regular meetings where we talk about our work on and with ActivityPods. Feel free to join, if you are curious or have an issue that you would like to talk about!
+We are having open bi-weekly meetings. In the meetings we demonstrate our current work progress for 20 to 30 minutes and leave room for discussion afterwards.
 
-- 📌 Where? https://bbb.paquerette.eu/rooms/ass-hvm-tbf-usp/join
-- :clock1: When ? Bi-weekly on Thursdays at 15:00 CET (see the matrix chat for announcements; the other week will be technical meetings)
+You are welcome to join if you are interested or want to talk about ActivityPub, Solid or beyond.
+We are looking forward to hear of your ideas, questions, and thoughts!
+
+:timer_clock: When? Every other Thursday at 15:00 CET (in even weeks, as of 2025-04-01 ) \
+:pushpin: Where? https://bbb.paquerette.eu/rooms/ass-hvm-tbf-usp/join \
+
+*In the past we had core dev meetings every other week. You can see the minutes for them below as well. We have outsourced them to a different time to keep matters more focused.*
 
 # 2025-01-09 CoreDev meeting
 
